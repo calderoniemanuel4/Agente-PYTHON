@@ -6,6 +6,8 @@ Las consultas del recorrido están en las [notas e informe de avance de la seman
 La segunda práctica permite ver el intercambio con la herramienta usando
 `python -m labs.pedidos_api "¿Ya salió mi pedido PED-002?" --mostrar-flujo`.
 También funciona `python labs/pedidos_api.py "¿Ya salió mi pedido PED-002?" --mostrar-flujo`.
+La [primera práctica de la semana 2](docs/semana-2.md) añade una escritura
+ficticia que requiere confirmación en la terminal y no usa la API.
 
 ## Ejecución local
 
@@ -61,4 +63,5 @@ scripts carguen `.env` desde la raíz, la prioridad del entorno, el rechazo de
 claves ausentes o vacías y los dos caminos del laboratorio de pedidos (con y sin
 llamada a la herramienta), sin llamadas a la API. La autenticación real con
 OpenAI se verifica por separado al ejecutar uno de los scripts.
-Postman no aplica: este proyecto se ejecuta por consola y no expone endpoints HTTP.
+Postman no aplica todavía: este proyecto se ejecuta por consola y aún no
+expone endpoints HTTP.

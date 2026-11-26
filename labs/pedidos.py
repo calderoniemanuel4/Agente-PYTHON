@@ -13,8 +13,13 @@ class ConsultaPedido(BaseModel):
     id: str = Field(pattern=r"^PED-[0-9]{3}$")
 
 
+def crear_catalogo_pedidos() -> dict[str, str]:
+    """Return a fresh catalog for the local exercises."""
+    return {"PED-001": "en preparación", "PED-002": "enviado"}
+
+
 def consultar_estado_pedido(id: str) -> dict[str, str]:
-    pedidos = {"PED-001": "en preparación", "PED-002": "enviado"}
+    pedidos = crear_catalogo_pedidos()
     return {"id": id, "estado": pedidos.get(id, "no encontrado")}
 
 
